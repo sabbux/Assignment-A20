@@ -16,6 +16,7 @@ Rispondere alla domanda di ricerca della traccia **A20**: *le distribuzioni dei 
 ```text
 assignment-A20/
 ├── README.md               # Obiettivo, metadati del dataset e istruzioni di riproducibilità
+├── PROTOCOL.md             # Protocollo sperimentale definito a priori (ipotesi, metriche e controlli)
 ├── requirements.txt        # Dipendenze Python e relative versioni
 ├── data/
 │   ├── download_data.py    # Script per scaricare il dataset da UCI ML Repository
