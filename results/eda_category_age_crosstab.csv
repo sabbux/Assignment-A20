@@ -1,0 +1,7 @@
+Category,<40,40-55,>55,All
+0=Blood Donor,141,283,109,533
+0s=suspect Blood Donor,0,4,3,7
+1=Hepatitis,14,7,3,24
+2=Fibrosis,3,10,8,21
+3=Cirrhosis,2,12,16,30
+All,160,316,139,615
